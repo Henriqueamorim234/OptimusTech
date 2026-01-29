@@ -1,0 +1,61 @@
+.secao_sobrenos{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 4em;
+    
+}
+
+.subtitulo_sobrenos{
+    padding-bottom: 2em;
+    color: var(--cor-segundaria);
+    font-weight: 600;
+    font-family: var(--font-principal);
+}
+
+.titulo_sobrenos{
+    padding-bottom: 0.70em;
+    font-weight: 600;
+    font-family: var(--font-principal);
+    font-size: 48px;
+}
+
+.paragrafo_sobrenos{
+    color: var(--cor_texto_principal);
+    font-size: 20px;
+    font-weight: 400;
+    font-family: var(--font-principal);
+    margin: 0 24vw 0 24vw;
+    text-align: center;
+}
+
+.secao_numero{
+    display: flex;
+    margin: 4em 10vw 0 10vw;
+}
+
+.numero{
+    color: var(--cor-segundaria);
+    font-weight: 600;
+    font-family: var(--font-principal);
+    font-size: 60px;
+    padding-bottom: 0.2em;
+}
+
+.lista_item_numero{
+    padding: 0 1.2em;
+    text-align: start;
+}
+
+.lista_numero_titulo{
+    font-size: 18px;
+    font-family: var(--font-principal);
+    color: var(--cor-principal);
+    padding-bottom: 0.5em;
+}
+
+.lista_numero_paragrafo{
+    font-weight: 400;
+    font-family: var(--font-principal);
+    color: var(--cor_texto_principal);
+}

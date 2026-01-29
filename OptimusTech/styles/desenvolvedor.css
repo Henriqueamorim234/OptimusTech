@@ -1,0 +1,85 @@
+.secao_desenvolvedor{
+    text-align: center;
+   background-color: var(--cor_de_fundo2);
+   margin: 3em 10vw;
+   padding: 3em 3em;
+   border-radius: 16px;
+}
+
+.subtitulo_desenvolvedor{
+    color: var(--cor-segundaria);
+    font-size: 14px;
+    font-family: var(--font-principal);
+    font-weight: 600;
+}
+
+.paragrafo_desenvolvedor{
+    font-size: 36px;
+    font-family: var(--font-principal);
+    color: var(--cor-principal);
+    margin: 0.5em 0;
+}
+
+.nome_desenvolvedora{
+    color: var(--cor-principal);
+    font-family: var(--font-principal);
+    margin: 1em 0;
+}
+
+.trabalho_desenvolvedora{
+    color: var(--cor_texto_principal);
+    font-size: 14px;
+    font-weight: 400;
+    font-family: var(--font-principal);
+}
+
+.rodape{
+    text-align: center;
+    padding: 4em 0;
+    background-color: var(--cor_de_fundo3);
+}
+
+.rodape_titulo{
+font-family: var(--font-principal);
+font-size: 36px;
+font-weight: 600;
+color: var(--cor-principal);
+}
+
+.rodape_paragrafo{
+    font-size: 20px;
+    font-family: var(--font-principal);
+    color: var(--cor_texto_principal);
+    font-weight: 400;
+    margin: 2em 0;
+}
+
+.rodape_divisao{
+    margin-bottom: 2em;
+}
+
+.botao_rodape, .botao_texto{
+     background-color: var(--cor-segundaria);
+    text-align: center;
+    color: var(--cor_de_fundo);
+    padding: 0.25em 0.25em;
+    border: 15px solid var(--cor-segundaria);
+    border-radius: 10px;
+    font-family: var(--font-principal);
+    
+}
+
+.rodape_direitos{
+    font-size: 16px;
+    color: var(--cor_texto_principal);
+    font-weight: 400;
+}
+
+.rodape_pesquisa{
+    border-color: var(--cor-da-borda);
+    background-color: var(--cor_de_fundo);
+    padding: 1em 10em 1em 0.5em;
+    margin-right: 1em;
+    border-radius: 8px;
+    text-align: left;
+}

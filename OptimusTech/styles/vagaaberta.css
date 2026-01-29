@@ -1,0 +1,73 @@
+.vaga_aberta{
+text-align: center;
+margin-top: 7em;
+}
+
+.subtitulo_vaga_aberta{
+    background-color: var(--cor_de_fundo2);
+    color: var(--cor-segundaria);
+    padding: 1px 0.5em 1px 0.5em;
+    border: solid 1px var(--cor_de_fundo2);
+    border-radius: 10px;
+    font-size: 14px;
+    font-family: var(--font-principal);
+    
+}
+
+.titulo_vaga_aberta{
+    font-size: 36px;
+    font-weight: 600;
+    font-family: var(--font-principal);
+    padding: 1em 0 ;
+}
+
+.paragrafo_vaga_aberta{
+    font-weight: 400;
+    font-size: 20px;
+    font-family: var(--font-principal);
+    color: var(--cor_texto_principal);
+    padding-bottom: 2em;
+}
+
+.oportunidades{
+    margin-left: 30vw;
+}
+
+.oportunidades_lista{
+border: solid 1px var(--cor_borda);
+margin-right: 30vw;
+border-radius: 10px;
+padding: 1em 0 1em 1em;
+margin-bottom: 1em;
+}
+
+.oportunidades_divisao{
+    display: flex;
+    margin-top: 1em;
+}
+
+
+.full{
+    margin-right: 1em;
+}
+
+.oportunidades_titulo{
+    margin: 3em 0 2em 0;
+    font-family: var(--font-principal);
+    font-weight: 500;
+    color: var(--cor-principal);
+}
+
+.oportunidades_titulo_lista{
+    color: var(--cor-principal);
+    font-size: 18px;
+    font-family: var(--font-principal);
+    font-weight: 500;
+}
+
+.oportunidades_lista_paragrafo{
+    color: var(--cor_texto_principal);
+    font-weight: 500;
+    font-family: var(--font-principal);
+    
+}

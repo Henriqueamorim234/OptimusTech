@@ -1,0 +1,41 @@
+.cabeca{
+    display: flex;
+    justify-content: space-between;
+    padding: 1em 4.5em 0 4.5em;
+    text-align: center;
+}
+
+.cabeca_titulo{
+ padding-left: 0.5em;
+ size: 18px;
+ font-family: var(--font-principal);
+}
+
+.cabeca_divisao{
+    display: flex;
+    align-items: center;
+}
+
+.cabeca_divisao_link{
+    display: flex;
+    align-items: center;
+    padding-right: 15em;
+}
+
+.cabeca_texto{
+    padding: 0 1em;
+    color: var(--cor_texto_principal);
+    font-family: var(--font-principal);
+}
+
+.cabeca_cadastro{
+    background-color: var(--cor-segundaria);
+    text-align: center;
+    color: var(--cor_de_fundo);
+    padding: 0.25em 0.25em;
+    border: 15px solid var(--cor-segundaria);
+    border-radius: 10px;
+    font-family: var(--font-principal);
+}
+
+

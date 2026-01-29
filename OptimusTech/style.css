@@ -1,0 +1,25 @@
+@import url(./styles/header.css);
+@import url(./styles/sobrenos.css);
+@import url(./styles/vagaaberta.css);
+@import url(./styles/desenvolvedor.css);
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+:root{
+--cor-principal: #101828;
+--cor-segundaria: #8E2424;
+--cor_texto_principal: #667085;
+--cor_texto_titulo: #3A404E;
+--cor_de_fundo: #ffffff;
+--font-principal: "Inter", sans-serif;
+--cor_de_fundo2:  rgba(142, 36, 36, 0.05);
+--cor_borda: rgba(234, 236, 240, 1);
+--cor_de_fundo3: #F9FAFB;
+--cor-da-borda: #D0D5DD;
+;
+}
+
+body{
+    background-color: var(--cor_de_fundo);
+    size: 16px;
+    font-weight: 500;
+}
